@@ -154,7 +154,7 @@ export default function HomePage() {
           </p>
           <div className="home-dev-card">
             <div className="home-dev-avatar">AJ</div>
-            <h3 className="home-dev-name">H M Ajay</h3>
+            <h3 className="home-dev-name">Manjushree</h3>
             <p className="home-dev-role">Information Science Engineer</p>
             <p className="home-dev-bio">
               Passionate about building tools that solve real problems.
