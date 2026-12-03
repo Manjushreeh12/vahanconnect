@@ -5,6 +5,7 @@ const { sendOtpEmail } = require("../utils/mailer");
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+
 // ── POST /auth/send-otp ───────────────────────────────────────────────────────
 const sendOtp = async (req, res, next) => {
   try {
