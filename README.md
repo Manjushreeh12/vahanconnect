@@ -2,7 +2,7 @@
 
 VahanConnect is a full-stack MERN application that lets registered users find and contact vehicle owners by plate number. Built for real situations like blocked parking, accidental damage, or emergency contact — without ever exposing personal details like phone numbers.
 
-Live app: [vehicle-kappa-eight.vercel.app](https://vehicle-kappa-eight.vercel.app)
+Live app: [https://vahanconnect-seven.vercel.app/)
 
 ---
 
