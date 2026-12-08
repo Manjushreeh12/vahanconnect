@@ -291,6 +291,3 @@ The `vercel.json` SPA rewrite is already configured — all routes resolve to th
 
 ---
 
-## License
-
-Built for educational and demonstration purposes by [Ajay](https://github.com/HMAjay).
